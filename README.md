@@ -1,5 +1,5 @@
 # 💫 About Me:
-🔭 I’m currently working on<br>👯 I’m looking to collaborate on<br>🤝 I’m looking for help with<br>🌱 I’m currently learning<br>💬 Ask me about<br>⚡ Fun fact
+🔭 I’m currently working on<AI Powered product>👯 I’m looking to collaborate on<SaaS product>🤝 I’m looking for help with<br>🌱 I’m currently learning<AI engineering>💬 Ask me about<AI powered software development>⚡ Fun fact
 
 
 ## 🌐 Socials:
